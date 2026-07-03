@@ -1,0 +1,55 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0F172A"/>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <ellipse cx="804" cy="488" rx="420" ry="220" fill="#60A5FA" fill-opacity="0.35"/>
+  <ellipse cx="224" cy="355" rx="220" ry="360" fill="#F97316" fill-opacity="0.24"/>
+  <ellipse cx="1385" cy="317" rx="260" ry="370" fill="#60A5FA" fill-opacity="0.32"/>
+  <g filter="url(#blur)">
+    <ellipse cx="160" cy="110" rx="18" ry="18" fill="white" fill-opacity="0.85"/>
+    <ellipse cx="360" cy="100" rx="16" ry="16" fill="white" fill-opacity="0.8"/>
+    <ellipse cx="520" cy="105" rx="18" ry="18" fill="white" fill-opacity="0.82"/>
+    <ellipse cx="640" cy="96" rx="12" ry="12" fill="white" fill-opacity="0.78"/>
+    <ellipse cx="840" cy="100" rx="14" ry="14" fill="white" fill-opacity="0.82"/>
+    <ellipse cx="1080" cy="100" rx="17" ry="17" fill="white" fill-opacity="0.8"/>
+    <ellipse cx="1220" cy="96" rx="13" ry="13" fill="white" fill-opacity="0.78"/>
+    <ellipse cx="1365" cy="102" rx="16" ry="16" fill="white" fill-opacity="0.82"/>
+  </g>
+  <g opacity="0.82">
+    <rect x="770" y="110" width="42" height="210" rx="21" fill="white"/>
+    <rect x="660" y="180" width="260" height="42" rx="21" fill="white"/>
+  </g>
+  <g opacity="0.32">
+    <ellipse cx="267" cy="602" rx="70" ry="150" fill="#0B1220"/>
+    <ellipse cx="439" cy="560" rx="55" ry="132" fill="#0B1220"/>
+    <ellipse cx="1140" cy="582" rx="76" ry="155" fill="#0B1220"/>
+    <ellipse cx="1309" cy="623" rx="88" ry="173" fill="#0B1220"/>
+  </g>
+  <g opacity="0.92" fill="#111827">
+    <circle cx="798" cy="485" r="72"/>
+    <rect x="718" y="548" width="164" height="225" rx="82"/>
+    <rect x="588" y="474" width="260" height="54" rx="27" transform="rotate(-28 588 474)"/>
+    <rect x="758" y="454" width="260" height="54" rx="27" transform="rotate(28 758 454)"/>
+  </g>
+  <g opacity="0.55">
+    <rect x="140" y="680" width="210" height="160" rx="24" fill="#0B1220"/>
+    <rect x="1230" y="670" width="230" height="170" rx="24" fill="#0B1220"/>
+  </g>
+  <rect width="1600" height="900" fill="url(#fade)"/>
+  <defs>
+    <linearGradient id="bg" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1E3A8A"/>
+      <stop offset="0.52" stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#020617" stop-opacity="0.15"/>
+      <stop offset="0.78" stop-color="#020617" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#020617" stop-opacity="0.45"/>
+    </linearGradient>
+    <filter id="blur" x="98" y="38" width="1335" height="144" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+      <feGaussianBlur stdDeviation="14" result="effect1_foregroundBlur_1_2"/>
+    </filter>
+  </defs>
+</svg>

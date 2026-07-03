@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f2f1ed;
+  --foreground: #1f2a37;
+  --primary: #a63d40;
+  --secondary: #355070;
+  --accent: #e09f3e;
+  --card: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-nunito);
+  --font-serif: var(--font-lora);
+}
+
+body {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-nunito), sans-serif;
+  background-image: linear-gradient(180deg, #f7f6f1 0%, #efede7 100%);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-nunito), sans-serif;
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+button {
+  cursor: pointer;
+}
